@@ -1,135 +1,193 @@
-### Hi there 👋, I'm Simon Stirling
+[![Simon Stirling | Lead Solution Architect](assets/simon-stirling.svg)](https://bestdev.co.il/)
 
-**CTO | Solution Architect | Full Stack Developer**
+[**Portfolio**](https://bestdev.co.il/) · [**CV**](https://bestdev.co.il/media/Simon_Stirling_Lead_Solution_Architect_CV.pdf "Download my CV (PDF)") · [**LinkedIn**](https://www.linkedin.com/in/simon-stirling/) · [**Writing**](https://bestdev.co.il/blog/)
 
----
+I design data platforms and integrations on **AWS and Azure**. After **25+ years in software**, I still split my time between leading engineering teams and writing production C#.
 
-I'm a multifaceted technology professional with over 20 years of experience in system analysis, development, and management. My journey has taken me through various industries and roles, including CTO, project manager, team leader, instructor, and full stack developer.
+## Production work
 
-### 🚀 Expertise
-- **Software Development:** Full stack development using modern frameworks like React, Angular, and .NET.
-- **Cloud Solutions:** Proficient in AWS and Azure, with a focus on scalable, cloud-native architectures.
-- **Leadership:** Proven track record of leading technical teams and delivering complex solutions.
+**[AWS reporting for five inspection sites](https://bestdev.co.il/case-studies/inspection-ai/)**<br>Was it a quiet day, or did an upload fail? I built dashboards that help managers tell the difference. Staff can also ask questions in English or Hebrew. My .NET service checks the fields and joins in Amazon Bedrock’s query plans before querying Athena.
 
-### 💼 Professional Snapshot
-I specialize in creating robust, scalable software solutions and have a knack for transforming ideas into high-quality, maintainable products. I thrive in dynamic environments, managing cross-functional teams and bridging the gap between technical and business requirements.
+- I led the [move from Zendesk to Jira](https://bestdev.co.il/case-studies/service-desk-migration/), migrating **around 25,000 tickets** and preserving every open request.
+- I designed a [contact centre assistant](https://bestdev.co.il/case-studies/support-assistant/) that helped cut average handling time by **22%**.
 
-### 📫 Contact Me
-- **LinkedIn:** [Simon Stirling](https://www.linkedin.com/in/simon-stirling/)
-- **Website:** [Best Dev](https://bestdev.co.il/)
-- **GitHub:** [Simonsbs](https://github.com/Simonsbs)
+## Live demos
 
-Feel free to reach out if you want to talk tech, discuss business solutions, or just chat about the latest trends in software development!
+Try the demos with synthetic data or [explore the architecture diagrams](https://bestdev.co.il/projects/#demos).
 
----
+<a href="https://integration.bestdev.co.il/"><img align="left" width="44" height="44" src="assets/integration.svg" alt=""><strong>Integration Lab</strong></a> · [Code](https://github.com/Simonsbs/integration-reliability-lab "Integration Lab source") · [C#](https://github.com/Simonsbs/integration-reliability-lab/tree/main/server/IntegrationLab.Api "ASP.NET Core reference API")<br>Send the same webhook twice. Count the orders.
 
-I look forward to collaborating and building innovative solutions together. ✨
+<a href="https://knowledge.bestdev.co.il/"><img align="left" width="44" height="44" src="assets/knowledge.svg" alt=""><strong>Knowledge Lab</strong></a> · [Code](https://github.com/Simonsbs/knowledge-assistant-lab "Knowledge Lab source")<br>Check an answer against its sources.
 
+<a href="https://workflow.bestdev.co.il/"><img align="left" width="44" height="44" src="assets/workflow.svg" alt=""><strong>Workflow Lab</strong></a> · [Code](https://github.com/Simonsbs/mcp-workflow-demo "Workflow Lab source")<br>Replay an MCP call. Check for duplicates.
 
-### Badges & Certificates
+<a href="https://traceability.bestdev.co.il/"><img align="left" width="44" height="44" src="assets/traceability.svg" alt=""><strong>Traceability Lab</strong></a> · [Code](https://github.com/Simonsbs/manufacturing-traceability-demo "Traceability Lab source")<br>Trace a correction to the original reading.
+
+<a href="https://presales.bestdev.co.il/"><img align="left" width="44" height="44" src="assets/presales.svg" alt=""><strong>Presales Workbench</strong></a> · [Code](https://github.com/Simonsbs/presales-solution-workbench "Presales Workbench source")<br>Test a five-second delivery deadline.
+
+## Background
+
+**BSc Computer Science** · University of the People<br>UK citizen based in Israel. I’m open to relocating to the UK and don’t need sponsorship.
+
+<details>
+<summary>Coursera specialisations and course certificates</summary>
+
+**Specialisations**
+
+- [AWS Cloud Solutions Architect Specialization](https://www.coursera.org/account/accomplishments/specialization/WMS8ATILWN67)
+- [IBM Generative AI Engineering Specialization](https://www.coursera.org/account/accomplishments/specialization/7VWANOFHUK9I)
+- [Google Cybersecurity Specialization](https://www.coursera.org/account/accomplishments/specialization/G2OBDCWVM39Y)
+- [Google Project Management: Specialization](https://www.coursera.org/account/accomplishments/specialization/TA6NTYVHP43P)
+- [Google IT Support Specialization](https://www.coursera.org/account/accomplishments/specialization/AZSOQ8YVBUNT)
+
+**AWS architecture**
+
+- [AWS Cloud Technical Essentials](https://www.coursera.org/account/accomplishments/records/X6S2HV1DJVUT)
+- [Architecting Solutions on AWS](https://www.coursera.org/account/accomplishments/records/SMJKQCROSH7U)
+- [Building Data Lakes on AWS](https://www.coursera.org/account/accomplishments/records/9SNF4PJN6RWC)
+- [Exam Prep: AWS Certified Solutions Architect - Associate](https://www.coursera.org/account/accomplishments/records/84SJHAOI2S5R)
+
+**AI applications and agents**
+
+- [Introduction to Artificial Intelligence (AI)](https://www.coursera.org/account/accomplishments/records/O7KF14SYW3TM)
+- [Generative AI: Introduction and Applications](https://www.coursera.org/account/accomplishments/records/6PYEOTM94ZU9)
+- [Generative AI: Prompt Engineering Basics](https://www.coursera.org/account/accomplishments/records/MAKRUQZC7P0C)
+- [Developing AI Applications with Python and Flask](https://www.coursera.org/account/accomplishments/records/86HB6OY2Q34B)
+- [Building Generative AI-Powered Applications with Python](https://www.coursera.org/account/accomplishments/records/9JQLKO9EYLM5)
+- [The Complete LangChain & LLMs Guide](https://www.coursera.org/account/accomplishments/records/L4LJAQXJJL03)
+- [Project: Generative AI Applications with RAG and LangChain](https://www.coursera.org/account/accomplishments/records/3ETYV5AZ0YD3)
+- [Fundamentals of AI Agents Using RAG and LangChain](https://www.coursera.org/account/accomplishments/records/3HHBC7JW6XNS)
+
+**Language models**
+
+- [Generative AI and LLMs: Architecture and Data Preparation](https://www.coursera.org/account/accomplishments/records/RLQXXCAT76LS)
+- [Gen AI Foundational Models for NLP & Language Understanding](https://www.coursera.org/account/accomplishments/records/LFKB1D6L0WI1)
+- [Generative AI Language Modeling with Transformers](https://www.coursera.org/account/accomplishments/records/7KAS9KD4ZGK8)
+- [Generative AI Engineering and Fine-Tuning Transformers](https://www.coursera.org/account/accomplishments/records/FL49MJSN1U5U)
+- [Generative AI Advance Fine-Tuning for LLMs](https://www.coursera.org/account/accomplishments/records/XM7VE5AYEG8B)
+
+**Data science and machine learning**
+
+- [Python for Data Science, AI & Development](https://www.coursera.org/account/accomplishments/records/ORFJBC9MP3YC)
+- [Data Analysis with Python](https://www.coursera.org/account/accomplishments/records/LIJMP90QSEAX)
+- [Machine Learning with Python](https://www.coursera.org/account/accomplishments/records/0JMQC3VT0RD4)
+- [Introduction to Deep Learning & Neural Networks with Keras](https://www.coursera.org/account/accomplishments/records/RT89ZYZZO3DD)
+
+**Cybersecurity**
+
+- [Foundations of Cybersecurity](https://www.coursera.org/account/accomplishments/records/KHF5CZO4MN7L)
+- [Introduction to Cybersecurity Essentials](https://www.coursera.org/account/accomplishments/records/QK42CQTK7AWW)
+- [Play It Safe: Manage Security Risks](https://www.coursera.org/account/accomplishments/records/OQKACHZJEHAQ)
+- [Connect and Protect: Networks and Network Security](https://www.coursera.org/account/accomplishments/records/HLFWU9LQWKEQ)
+- [Tools of the Trade: Linux and SQL](https://www.coursera.org/account/accomplishments/records/93KGWVVQRUDW)
+- [Assets, Threats, and Vulnerabilities](https://www.coursera.org/account/accomplishments/records/YR4CMEIEZIKK)
+- [Sound the Alarm: Detection and Response](https://www.coursera.org/account/accomplishments/records/4YPSKCW9Z4PS)
+- [Automate Cybersecurity Tasks with Python](https://www.coursera.org/account/accomplishments/records/YM5RRAH012R0)
+- [Introduction to Cybersecurity Careers](https://www.coursera.org/account/accomplishments/records/S7LGTWAGN3WX)
+- [Put It to Work: Prepare for Cybersecurity Jobs](https://www.coursera.org/account/accomplishments/records/VEKB8AKZ7EOP)
+
+**IT operations and networking**
+
+- [Technical Support Fundamentals](https://www.coursera.org/account/accomplishments/records/QNCGNZLIOG7P)
+- [The Bits and Bytes of Computer Networking](https://www.coursera.org/account/accomplishments/records/VCXYDOBPBJLW)
+- [Operating Systems and You: Becoming a Power User](https://www.coursera.org/account/accomplishments/records/J1J189276JZT)
+- [System Administration and IT Infrastructure Services](https://www.coursera.org/account/accomplishments/records/47NCPRK9POIJ)
+- [IT Security: Defense against the digital dark arts](https://www.coursera.org/account/accomplishments/records/AT0AJZO3CCN1)
+- [G Suite Administrator Fundamentals](https://www.coursera.org/account/accomplishments/records/7BGR3HYYALWB)
+
+**Project management**
+
+- [Foundations of Project Management](https://www.coursera.org/account/accomplishments/records/JEW3AJ2EVATY)
+- [Project Initiation: Starting a Successful Project](https://www.coursera.org/account/accomplishments/records/WTKQRTS4AEXR)
+- [Project Planning: Putting It All Together](https://www.coursera.org/account/accomplishments/records/F44CJCASFM3K)
+- [Project Execution: Running the Project](https://www.coursera.org/account/accomplishments/records/JQYVQJCKD49J)
+- [Agile Project Management](https://www.coursera.org/account/accomplishments/records/GG94WNVZ9MLU)
+- [Capstone: Applying Project Management in the Real World](https://www.coursera.org/account/accomplishments/records/QFC74LUMKSDL)
+
+**Simulation and game design**
+
+- [Digital Twins](https://www.coursera.org/account/accomplishments/records/XY3WVKHQZNK8)
+- [Introduction to Game Design](https://www.coursera.org/account/accomplishments/records/1YRI65D1ZKZR)
+
+</details>
+
+<details>
+<summary>Credly badges</summary>
 
 <!--START_SECTION:badges-->
-[![Human Biology (HumBio1001 - 2022)](https://images.credly.com/size/110x110/images/bdfee462-eb6b-452d-ab62-d864e10b0f8d/image.png)](http://www.credly.com/badges/bf26ffde-19e6-4b48-bb86-449bec35aea5 "Human Biology (HumBio1001 - 2022)")
-[![Art History I (ARTHIST1001)](https://images.credly.com/size/110x110/images/16e8004a-de12-4fc9-8438-bc8f08da45e7/image.png)](http://www.credly.com/badges/3864342a-49e3-41c8-81ed-e1c3c79a5240 "Art History I (ARTHIST1001)")
-[![Ancient Greek Philosophers (PHIL1001)](https://images.credly.com/size/110x110/images/2ee6cda8-79f0-476d-bbca-be1477d46999/image.png)](http://www.credly.com/badges/4e572cb0-0fef-4612-a18e-edb4f4742bb6 "Ancient Greek Philosophers (PHIL1001)")
-[![Introduction to Nutrition (HLTH1010)](https://images.credly.com/size/110x110/images/e3f74032-2b3b-4895-bfc9-37169e182ab3/image.png)](http://www.credly.com/badges/4d41bd8f-93e5-49ed-8679-fab77015016e "Introduction to Nutrition (HLTH1010)")
-[![Introduction to Chemistry (CHEM1001)](https://images.credly.com/size/110x110/images/f9bf9045-e662-4552-9de0-4f5b9fe029ab/blob)](http://www.credly.com/badges/6ace873c-199e-4aa5-8260-f20e8b6a8a3c "Introduction to Chemistry (CHEM1001)")
-[![Microbiology (SCIE1045)](https://images.credly.com/size/110x110/images/4da6a3ea-492f-4cf5-82b4-66e1e9cc3f8e/image.png)](http://www.credly.com/badges/a656f9e2-8ef3-4b15-beba-4da527e18d1a "Microbiology (SCIE1045)")
-[![Introduction to Information Technology (CS1001)](https://images.credly.com/size/110x110/images/a388f242-235e-49f9-92bb-312b7026a3e3/image.png)](http://www.credly.com/badges/72da4519-5793-44bf-8a08-7b633909e7bb "Introduction to Information Technology (CS1001)")
-[![Environmental Science (ENVS1001)](https://images.credly.com/size/110x110/images/c8d4447e-1caf-4147-a852-0f564707dcaa/image.png)](http://www.credly.com/badges/c9c2d527-1381-416f-9d85-b1a1f0dd7836 "Environmental Science (ENVS1001)")
-[![Macroeconomics (ECON1001)](https://images.credly.com/size/110x110/images/d64f2730-0c18-4c8b-ab45-001b09e4d86f/image.png)](http://www.credly.com/badges/65ae9dfa-da1a-493a-a6b9-9aa8f78f5a04 "Macroeconomics (ECON1001)")
-[![English Composition I (ENG1001)](https://images.credly.com/size/110x110/images/70b118fc-ca7f-4513-b55f-54ee93214edf/image.png)](http://www.credly.com/badges/1a4d6de8-bd48-4c4b-b213-9e4f9f991838 "English Composition I (ENG1001)")
-[![Microeconomics (ECON1002)](https://images.credly.com/size/110x110/images/48f1ccf5-31a8-4217-ba7e-6c5fc458bf31/image.png)](http://www.credly.com/badges/28d0f668-abc0-4e27-8f13-9c04e021ce8a "Microeconomics (ECON1002)")
-[![Project Management (PM1001)](https://images.credly.com/size/110x110/images/a48f3ef4-ad29-4a58-976d-49d1276ba883/image.png)](http://www.credly.com/badges/bc010fb5-9a75-4b1b-8708-00481c6e4767 "Project Management (PM1001)")
-[![Introduction to Ethics (PHIL1002)](https://images.credly.com/size/110x110/images/6e6d8345-8e95-443e-9bef-0428826cf6ad/image.png)](http://www.credly.com/badges/92fe3dc0-7525-4774-acba-584045ac366c "Introduction to Ethics (PHIL1002)")
-[![Financial Accounting (BUSI 1010)](https://images.credly.com/size/110x110/images/26244778-10d5-4c90-b2ea-b1a75dbd47a4/image.png)](http://www.credly.com/badges/900d6aae-2c57-45cd-8644-f34918548d60 "Financial Accounting (BUSI 1010)")
-[![Conflict Resolution (ConRes1001 - 2022)](https://images.credly.com/size/110x110/images/22ef9be7-262e-4cc0-b40d-dd5251cc15ba/image.png)](http://www.credly.com/badges/3b9a6f76-8f48-46d4-9f30-d4ad0d3f717a "Conflict Resolution (ConRes1001 - 2022)")
-[![Introduction to Statistics (STAT1001)](https://images.credly.com/size/110x110/images/47c088e0-cb13-489a-975f-17c2fa35029a/blob)](http://www.credly.com/badges/ad6184ff-4236-44c2-a966-386638fee369 "Introduction to Statistics (STAT1001)")
-[![Calculus I (MATH1040)](https://images.credly.com/size/110x110/images/94bfc800-bb1c-4a50-b181-2d774b03fc00/image.png)](http://www.credly.com/badges/5e5735f5-92be-4be9-957a-736782797c68 "Calculus I (MATH1040)")
-[![Introduction to College Mathematics (MATH1020)](https://images.credly.com/size/110x110/images/c65300f1-50c1-4b8a-a9f9-bf316c974c39/blob)](http://www.credly.com/badges/b7f05631-abbb-4c55-9ee9-2392a97dd630 "Introduction to College Mathematics (MATH1020)")
-[![College Algebra (CA1001 - 2022)](https://images.credly.com/size/110x110/images/b76299be-5bed-4ab9-b8f6-d7122c710696/image.png)](http://www.credly.com/badges/a105f18e-e51e-4c0a-beeb-6c9291043de7 "College Algebra (CA1001 - 2022)")
-[![Cybersecurity Compliance Framework, Standards & Regulations](https://images.credly.com/size/110x110/images/e369b69d-cad6-4eb2-b869-a0b13498cefb/blob)](http://www.credly.com/badges/bce7b9f0-2a4f-488c-8a7d-b2866282edf5 "Cybersecurity Compliance Framework, Standards & Regulations")
-[![Chatbot Building Essentials with IBM watsonx Assistant (V2)](https://images.credly.com/size/110x110/images/0680be6a-7c03-4c38-912c-7f1c2429364b/Coursera_20Chatbot_20Bldg_20Essen_20with_20watsonx_20Assist_20V2.png)](http://www.credly.com/badges/3139789b-5551-435b-bbf7-2353da45385c "Chatbot Building Essentials with IBM watsonx Assistant (V2)")
-[![Cybersecurity Job Search, Resume, and Interview Prep](https://images.credly.com/size/110x110/images/a6525eb2-4761-4bdf-b9a0-d28219d5a8ae/image.png)](http://www.credly.com/badges/6c816f53-f1f2-4133-a37a-5c2da8b554bb "Cybersecurity Job Search, Resume, and Interview Prep")
-[![IBM Cybersecurity Analyst Professional Certificate (V2)](https://images.credly.com/size/110x110/images/2f194645-bbf5-4f75-a48c-aba81d29e592/Coursera_20IBM_20Cybersecurity_20Analyst_20Professional_20Certificate_20V2.png)](http://www.credly.com/badges/07d432af-01b9-485e-b7f3-a765f078ac22 "IBM Cybersecurity Analyst Professional Certificate (V2)")
-[![Generative AI Essentials for Cybersecurity](https://images.credly.com/size/110x110/images/69c4c53b-5f46-4709-b631-b5a8d179718c/image.png)](http://www.credly.com/badges/d2e73cc9-c4d0-47ff-8bf0-299b0751ba8d "Generative AI Essentials for Cybersecurity")
-[![CompTIA Security+ and CompTIA CySA+ Exam Readiness](https://images.credly.com/size/110x110/images/2264336e-bc62-473e-9ff8-4878e3b93086/blob)](http://www.credly.com/badges/7fab763a-c6ae-4554-a79f-a64abc534722 "CompTIA Security+ and CompTIA CySA+ Exam Readiness")
-[![Cybersecurity Breach Case Studies](https://images.credly.com/size/110x110/images/d93f9c40-fb19-4aae-ac34-4e068d391115/blob)](http://www.credly.com/badges/a6e6eb01-895c-443e-882d-267d4588e1c2 "Cybersecurity Breach Case Studies")
-[![Incident Response and Digital Forensics](https://images.credly.com/size/110x110/images/411edab4-b1d6-4c00-9a32-888ff11c314e/blob)](http://www.credly.com/badges/9f765c60-6260-4a53-962b-15c8da922c3d "Incident Response and Digital Forensics")
-[![Penetration Testing, Threat Hunting, and Cryptography](https://images.credly.com/size/110x110/images/7cb8cab7-476c-4edc-b750-45d64522a782/blob)](http://www.credly.com/badges/cd1387b1-1068-481f-b7b4-afaf8adf6c18 "Penetration Testing, Threat Hunting, and Cryptography")
-[![Cybersecurity Architecture](https://images.credly.com/size/110x110/images/4312612f-2480-4052-a5bd-b72b78e86551/blob)](http://www.credly.com/badges/ac1a0c51-bd56-4c21-a732-78036bc606b9 "Cybersecurity Architecture")
-[![Database Essentials and Vulnerabilities](https://images.credly.com/size/110x110/images/ef9d282a-8f31-4b0f-9bbb-640a68ea4b7f/Coursera_20Database_20Essentials_20and_20Vulnerabilities.png)](http://www.credly.com/badges/45ecf21c-7280-497c-9d07-81f59c93a8d3 "Database Essentials and Vulnerabilities")
-[![Network Security & Database Vulnerabilities](https://images.credly.com/size/110x110/images/ac3c7b20-510a-479f-b51f-b9e3972d25db/blob)](http://www.credly.com/badges/7d506839-1a16-403b-90c5-bb20456e4e04 "Network Security & Database Vulnerabilities")
-[![Operating Systems: Overview, Administration, and Security](https://images.credly.com/size/110x110/images/f821064c-8e80-4900-bec2-a799a62157e5/Coursera_20Operating_20Systems_20Overview_20Administration_20and_20Security.png)](http://www.credly.com/badges/d7b70756-82a2-4060-a5a9-84f0a2f6cc45 "Operating Systems: Overview, Administration, and Security")
-[![Introduction to Cybersecurity Tools and Cyberattacks V3](https://images.credly.com/size/110x110/images/4ccd9157-c68a-4797-b23c-506601198991/blob)](http://www.credly.com/badges/33d9ca56-c3ad-4cff-81da-75c36700a1d1 "Introduction to Cybersecurity Tools and Cyberattacks V3")
-[![Generative AI Applications Specialist](https://images.credly.com/size/110x110/images/cdb44549-e7b6-47e7-a21f-160cecf8f38f/Coursera_20Generative_20AI_20Applications_20Specialist.png)](http://www.credly.com/badges/e77d0e6a-ecf2-4989-999b-9bc273020287 "Generative AI Applications Specialist")
-[![IBM Generative AI Engineering Professional Certificate](https://images.credly.com/size/110x110/images/468eaf1a-197c-44e2-9bd1-2f75bb7b5feb/Coursera_20IBM_20Generative_20AI_20Engineering_20Prof_20Cert.png)](http://www.credly.com/badges/400f8a39-c266-4781-8840-9d2a6232923f "IBM Generative AI Engineering Professional Certificate")
-[![Generative AI Advanced Fine-Tuning for LLMs](https://images.credly.com/size/110x110/images/e61e6ff9-3502-4d64-b726-64f932ffbf02/Coursera_20Generative_20AI_20Advanced_20Fine_20Tuning_20for_20LLMs.png)](http://www.credly.com/badges/c07689c5-bffd-4e38-b5bf-ae3ce2fdbe3c "Generative AI Advanced Fine-Tuning for LLMs")
-[![Generative AI Engineering with Transformers & LLMs](https://images.credly.com/size/110x110/images/6387f397-234b-480c-a0a0-4f9d6f8654a8/blob)](http://www.credly.com/badges/0b3ffd03-7dd7-4c99-b668-fe1627aaf06a "Generative AI Engineering with Transformers & LLMs")
-[![Generative AI Language Modeling with Transformers](https://images.credly.com/size/110x110/images/bc7582ae-95c6-4e92-a425-d355c65b7d10/image.png)](http://www.credly.com/badges/8987f149-31a7-46e7-a9b4-d5315461f441 "Generative AI Language Modeling with Transformers")
-[![Building Generative AI-Powered Applications with Python](https://images.credly.com/size/110x110/images/e462102c-b2ee-4208-aca0-b58f53331266/image.png)](http://www.credly.com/badges/ab847d90-314f-4214-893b-7defe33c6f5a "Building Generative AI-Powered Applications with Python")
-[![Generative AI Foundational Models for NLP & Language Understanding](https://images.credly.com/size/110x110/images/954a697e-66c0-45c3-8681-ced968dfa73e/blob)](http://www.credly.com/badges/f91ea41e-7290-4886-bc1b-2f1625305d04 "Generative AI Foundational Models for NLP & Language Understanding")
-[![Generative AI and LLMs: Architecture and Data Preparation](https://images.credly.com/size/110x110/images/a9f5d0ac-5ee8-47a6-a9df-09468f26e401/image.png)](http://www.credly.com/badges/3076a009-425c-461a-b2ba-cd4da5402051 "Generative AI and LLMs: Architecture and Data Preparation")
-[![Deep Learning Essentials with Keras](https://images.credly.com/size/110x110/images/91de936a-1322-446d-9ea6-949d78c57428/image.png)](http://www.credly.com/badges/37dc47b6-b656-4cd1-a158-5ed4377d42cd "Deep Learning Essentials with Keras")
-[![Data Analysis with Python](https://images.credly.com/size/110x110/images/950038fc-2519-4f79-8827-f71caf0f5095/image.png)](http://www.credly.com/badges/a874249a-802b-42fc-b806-4143461d3220 "Data Analysis with Python")
-[![Python Project for AI and Application Development](https://images.credly.com/size/110x110/images/33ed2910-9750-4613-aa2a-590e845c6edb/image.png)](http://www.credly.com/badges/7f01168f-4d74-4807-ac52-9fbe1815b6cb "Python Project for AI and Application Development")
-[![AI Agents Using RAG and LangChain](https://images.credly.com/size/110x110/images/bc1ee755-d8b5-4068-91fa-60a6e05f12dc/Coursera_20AI_20Agents_20Using_20RAG_20and_20LangChain.png)](http://www.credly.com/badges/57eb061a-70d9-469f-a20e-27eed0deb779 "AI Agents Using RAG and LangChain")
-[![Cybersecurity Essentials](https://images.credly.com/size/110x110/images/c1426860-8205-4220-a0d5-5e6d4f07db17/blob)](http://www.credly.com/badges/d8faf060-c210-49bc-beeb-05c20be91b7e "Cybersecurity Essentials")
-[![Introduction to Cybersecurity Careers](https://images.credly.com/size/110x110/images/a33f51fa-d8f8-4d3d-9dff-464396e7da92/image.png)](http://www.credly.com/badges/8bf0f99c-cd01-4938-ad33-9185f3aa5b24 "Introduction to Cybersecurity Careers")
-[![Google IT Support Professional Certificate (v2)](https://images.credly.com/size/110x110/images/fb97a12f-c0f1-4f37-9b7d-4a830199fe84/GCC_badge_IT_Support_1000x1000.png)](http://www.credly.com/badges/77b55532-bd1d-4fbc-9bbd-3f32d79a4cef "Google IT Support Professional Certificate (v2)")
+
+**Professional certificates**
+
+- [IBM Generative AI Engineering Professional Certificate](https://www.credly.com/badges/400f8a39-c266-4781-8840-9d2a6232923f)
+- [IBM Cybersecurity Analyst Professional Certificate (V2)](https://www.credly.com/badges/07d432af-01b9-485e-b7f3-a765f078ac22)
+- [Google IT Support Professional Certificate (v2)](https://www.credly.com/badges/77b55532-bd1d-4fbc-9bbd-3f32d79a4cef)
+
+**AI applications and data analysis**
+
+- [Generative AI Applications Specialist](https://www.credly.com/badges/e77d0e6a-ecf2-4989-999b-9bc273020287)
+- [AI Agents Using RAG and LangChain](https://www.credly.com/badges/57eb061a-70d9-469f-a20e-27eed0deb779)
+- [Chatbot Building Essentials with IBM watsonx Assistant (V2)](https://www.credly.com/badges/3139789b-5551-435b-bbf7-2353da45385c)
+- [Building Generative AI-Powered Applications with Python](https://www.credly.com/badges/ab847d90-314f-4214-893b-7defe33c6f5a)
+- [Python Project for AI and Application Development](https://www.credly.com/badges/7f01168f-4d74-4807-ac52-9fbe1815b6cb)
+- [Data Analysis with Python](https://www.credly.com/badges/a874249a-802b-42fc-b806-4143461d3220)
+
+**Language models and deep learning**
+
+- [Generative AI Advanced Fine-Tuning for LLMs](https://www.credly.com/badges/c07689c5-bffd-4e38-b5bf-ae3ce2fdbe3c)
+- [Generative AI Engineering with Transformers & LLMs](https://www.credly.com/badges/0b3ffd03-7dd7-4c99-b668-fe1627aaf06a)
+- [Generative AI Language Modeling with Transformers](https://www.credly.com/badges/8987f149-31a7-46e7-a9b4-d5315461f441)
+- [Generative AI Foundational Models for NLP & Language Understanding](https://www.credly.com/badges/f91ea41e-7290-4886-bc1b-2f1625305d04)
+- [Generative AI and LLMs: Architecture and Data Preparation](https://www.credly.com/badges/3076a009-425c-461a-b2ba-cd4da5402051)
+- [Deep Learning Essentials with Keras](https://www.credly.com/badges/37dc47b6-b656-4cd1-a158-5ed4377d42cd)
+
+**Cybersecurity**
+
+- [Cybersecurity Architecture](https://www.credly.com/badges/ac1a0c51-bd56-4c21-a732-78036bc606b9)
+- [Incident Response and Digital Forensics](https://www.credly.com/badges/9f765c60-6260-4a53-962b-15c8da922c3d)
+- [Penetration Testing, Threat Hunting, and Cryptography](https://www.credly.com/badges/cd1387b1-1068-481f-b7b4-afaf8adf6c18)
+- [Cybersecurity Breach Case Studies](https://www.credly.com/badges/a6e6eb01-895c-443e-882d-267d4588e1c2)
+- [Generative AI Essentials for Cybersecurity](https://www.credly.com/badges/d2e73cc9-c4d0-47ff-8bf0-299b0751ba8d)
+- [Cybersecurity Compliance Framework, Standards & Regulations](https://www.credly.com/badges/bce7b9f0-2a4f-488c-8a7d-b2866282edf5)
+- [Cybersecurity Essentials](https://www.credly.com/badges/d8faf060-c210-49bc-beeb-05c20be91b7e)
+- [Introduction to Cybersecurity Tools and Cyberattacks V3](https://www.credly.com/badges/33d9ca56-c3ad-4cff-81da-75c36700a1d1)
+- [CompTIA Security+ and CompTIA CySA+ Exam Readiness](https://www.credly.com/badges/7fab763a-c6ae-4554-a79f-a64abc534722)
+- [Introduction to Cybersecurity Careers](https://www.credly.com/badges/8bf0f99c-cd01-4938-ad33-9185f3aa5b24)
+- [Cybersecurity Job Search, Resume, and Interview Prep](https://www.credly.com/badges/6c816f53-f1f2-4133-a37a-5c2da8b554bb)
+
+**IT systems and networks**
+
+- [Introduction to Information Technology (CS1001)](https://www.credly.com/badges/72da4519-5793-44bf-8a08-7b633909e7bb)
+- [Database Essentials and Vulnerabilities](https://www.credly.com/badges/45ecf21c-7280-497c-9d07-81f59c93a8d3)
+- [Network Security & Database Vulnerabilities](https://www.credly.com/badges/7d506839-1a16-403b-90c5-bb20456e4e04)
+- [Operating Systems: Overview, Administration, and Security](https://www.credly.com/badges/d7b70756-82a2-4060-a5a9-84f0a2f6cc45)
+
+**Mathematics and statistics**
+
+- [Introduction to Statistics (STAT1001)](https://www.credly.com/badges/ad6184ff-4236-44c2-a966-386638fee369)
+- [Calculus I (MATH1040)](https://www.credly.com/badges/5e5735f5-92be-4be9-957a-736782797c68)
+- [College Algebra (CA1001 - 2022)](https://www.credly.com/badges/a105f18e-e51e-4c0a-beeb-6c9291043de7)
+- [Introduction to College Mathematics (MATH1020)](https://www.credly.com/badges/b7f05631-abbb-4c55-9ee9-2392a97dd630)
+
+**Business and communication**
+
+- [Project Management (PM1001)](https://www.credly.com/badges/bc010fb5-9a75-4b1b-8708-00481c6e4767)
+- [Conflict Resolution (ConRes1001 - 2022)](https://www.credly.com/badges/3b9a6f76-8f48-46d4-9f30-d4ad0d3f717a)
+- [Financial Accounting (BUSI 1010)](https://www.credly.com/badges/900d6aae-2c57-45cd-8644-f34918548d60)
+- [Macroeconomics (ECON1001)](https://www.credly.com/badges/65ae9dfa-da1a-493a-a6b9-9aa8f78f5a04)
+- [Microeconomics (ECON1002)](https://www.credly.com/badges/28d0f668-abc0-4e27-8f13-9c04e021ce8a)
+- [English Composition I (ENG1001)](https://www.credly.com/badges/1a4d6de8-bd48-4c4b-b213-9e4f9f991838)
+
+**Science and humanities**
+
+- [Human Biology (HumBio1001 - 2022)](https://www.credly.com/badges/bf26ffde-19e6-4b48-bb86-449bec35aea5)
+- [Introduction to Nutrition (HLTH1010)](https://www.credly.com/badges/4d41bd8f-93e5-49ed-8679-fab77015016e)
+- [Introduction to Chemistry (CHEM1001)](https://www.credly.com/badges/6ace873c-199e-4aa5-8260-f20e8b6a8a3c)
+- [Microbiology (SCIE1045)](https://www.credly.com/badges/a656f9e2-8ef3-4b15-beba-4da527e18d1a)
+- [Environmental Science (ENVS1001)](https://www.credly.com/badges/c9c2d527-1381-416f-9d85-b1a1f0dd7836)
+- [Introduction to Ethics (PHIL1002)](https://www.credly.com/badges/92fe3dc0-7525-4774-acba-584045ac366c)
+- [Ancient Greek Philosophers (PHIL1001)](https://www.credly.com/badges/4e572cb0-0fef-4612-a18e-edb4f4742bb6)
+- [Art History I (ARTHIST1001)](https://www.credly.com/badges/3864342a-49e3-41c8-81ed-e1c3c79a5240)
+
 <!--END_SECTION:badges-->
 
-
-
-### [Google Project Management: Specialization](https://www.coursera.org/account/accomplishments/specialization/TA6NTYVHP43P) [![Google Project Management: Specialization](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~TA6NTYVHP43P/CERTIFICATE_LANDING_PAGE~TA6NTYVHP43P.jpeg)](https://www.coursera.org/account/accomplishments/specialization/TA6NTYVHP43P)
-### [Google Cybersecurity Specialization](https://www.coursera.org/account/accomplishments/specialization/G2OBDCWVM39Y) [![Google Cybersecurity Specialization](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~G2OBDCWVM39Y/CERTIFICATE_LANDING_PAGE~G2OBDCWVM39Y.jpeg)](https://www.coursera.org/account/accomplishments/specialization/G2OBDCWVM39Y)
-### [AWS Cloud Solutions Architect  Specialization](https://www.coursera.org/account/accomplishments/specialization/WMS8ATILWN67) [![AWS Cloud Solutions Architect  Specialization](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~WMS8ATILWN67/CERTIFICATE_LANDING_PAGE~WMS8ATILWN67.jpeg)](https://www.coursera.org/account/accomplishments/specialization/WMS8ATILWN67)
-### [IBM Generative AI Engineering Specialization](https://www.coursera.org/account/accomplishments/specialization/7VWANOFHUK9I) [![IBM Generative AI Engineering Specialization](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~7VWANOFHUK9I/CERTIFICATE_LANDING_PAGE~7VWANOFHUK9I.jpeg)](https://www.coursera.org/account/accomplishments/specialization/7VWANOFHUK9I)
-### [Google IT Support Specialization](https://www.coursera.org/account/accomplishments/specialization/AZSOQ8YVBUNT) [![Google IT Support Specialization](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~AZSOQ8YVBUNT/CERTIFICATE_LANDING_PAGE~AZSOQ8YVBUNT.jpeg)](https://www.coursera.org/account/accomplishments/specialization/AZSOQ8YVBUNT)
-### [Data Analysis with Python](https://www.coursera.org/account/accomplishments/records/LIJMP90QSEAX) [![Data Analysis with Python](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~LIJMP90QSEAX/CERTIFICATE_LANDING_PAGE~LIJMP90QSEAX.jpeg)](https://www.coursera.org/account/accomplishments/records/LIJMP90QSEAX)
-### [Introduction to Deep Learning %26 Neural Networks with Keras](https://www.coursera.org/account/accomplishments/records/RT89ZYZZO3DD) [![Introduction to Deep Learning %26 Neural Networks with Keras](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~RT89ZYZZO3DD/CERTIFICATE_LANDING_PAGE~RT89ZYZZO3DD.jpeg)](https://www.coursera.org/account/accomplishments/records/RT89ZYZZO3DD)
-### [Generative AI and LLMs: Architecture and Data Preparation](https://www.coursera.org/account/accomplishments/records/RLQXXCAT76LS) [![Generative AI and LLMs: Architecture and Data Preparation](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~RLQXXCAT76LS/CERTIFICATE_LANDING_PAGE~RLQXXCAT76LS.jpeg)](https://www.coursera.org/account/accomplishments/records/RLQXXCAT76LS)
-### [Developing AI Applications with Python and Flask](https://www.coursera.org/account/accomplishments/records/86HB6OY2Q34B) [![Developing AI Applications with Python and Flask](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~86HB6OY2Q34B/CERTIFICATE_LANDING_PAGE~86HB6OY2Q34B.jpeg)](https://www.coursera.org/account/accomplishments/records/86HB6OY2Q34B)
-### [Building Generative AI-Powered Applications with Python](https://www.coursera.org/account/accomplishments/records/9JQLKO9EYLM5) [![Building Generative AI-Powered Applications with Python](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~9JQLKO9EYLM5/CERTIFICATE_LANDING_PAGE~9JQLKO9EYLM5.jpeg)](https://www.coursera.org/account/accomplishments/records/9JQLKO9EYLM5)
-### [Gen AI Foundational Models for NLP %26 Language Understanding](https://www.coursera.org/account/accomplishments/records/LFKB1D6L0WI1) [![Gen AI Foundational Models for NLP %26 Language Understanding](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~LFKB1D6L0WI1/CERTIFICATE_LANDING_PAGE~LFKB1D6L0WI1.jpeg)](https://www.coursera.org/account/accomplishments/records/LFKB1D6L0WI1)
-### [Generative AI Advance Fine-Tuning for LLMs ](https://www.coursera.org/account/accomplishments/records/XM7VE5AYEG8B) [![Generative AI Advance Fine-Tuning for LLMs ](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~XM7VE5AYEG8B/CERTIFICATE_LANDING_PAGE~XM7VE5AYEG8B.jpeg)](https://www.coursera.org/account/accomplishments/records/XM7VE5AYEG8B)
-### [Project: Generative AI Applications with RAG and LangChain](https://www.coursera.org/account/accomplishments/records/3ETYV5AZ0YD3) [![Project: Generative AI Applications with RAG and LangChain](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~3ETYV5AZ0YD3/CERTIFICATE_LANDING_PAGE~3ETYV5AZ0YD3.jpeg)](https://www.coursera.org/account/accomplishments/records/3ETYV5AZ0YD3)
-### [Generative AI Engineering and Fine-Tuning Transformers](https://www.coursera.org/account/accomplishments/records/FL49MJSN1U5U) [![Generative AI Engineering and Fine-Tuning Transformers](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~FL49MJSN1U5U/CERTIFICATE_LANDING_PAGE~FL49MJSN1U5U.jpeg)](https://www.coursera.org/account/accomplishments/records/FL49MJSN1U5U)
-### [Generative AI Language Modeling with Transformers](https://www.coursera.org/account/accomplishments/records/7KAS9KD4ZGK8) [![Generative AI Language Modeling with Transformers](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~7KAS9KD4ZGK8/CERTIFICATE_LANDING_PAGE~7KAS9KD4ZGK8.jpeg)](https://www.coursera.org/account/accomplishments/records/7KAS9KD4ZGK8)
-### [ IT Security: Defense against the digital dark arts ](https://www.coursera.org/account/accomplishments/records/AT0AJZO3CCN1) [![ IT Security: Defense against the digital dark arts ](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~AT0AJZO3CCN1/CERTIFICATE_LANDING_PAGE~AT0AJZO3CCN1.jpeg)](https://www.coursera.org/account/accomplishments/records/AT0AJZO3CCN1)
-### [The Complete LangChain %26 LLMs Guide](https://www.coursera.org/account/accomplishments/records/L4LJAQXJJL03) [![The Complete LangChain %26 LLMs Guide](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~L4LJAQXJJL03/CERTIFICATE_LANDING_PAGE~L4LJAQXJJL03.jpeg)](https://www.coursera.org/account/accomplishments/records/L4LJAQXJJL03)
-### [Operating Systems and You: Becoming a Power User](https://www.coursera.org/account/accomplishments/records/J1J189276JZT) [![Operating Systems and You: Becoming a Power User](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~J1J189276JZT/CERTIFICATE_LANDING_PAGE~J1J189276JZT.jpeg)](https://www.coursera.org/account/accomplishments/records/J1J189276JZT)
-### [ System Administration and IT Infrastructure Services](https://www.coursera.org/account/accomplishments/records/47NCPRK9POIJ) [![ System Administration and IT Infrastructure Services](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~47NCPRK9POIJ/CERTIFICATE_LANDING_PAGE~47NCPRK9POIJ.jpeg)](https://www.coursera.org/account/accomplishments/records/47NCPRK9POIJ)
-### [The Bits and Bytes of Computer Networking](https://www.coursera.org/account/accomplishments/records/VCXYDOBPBJLW) [![The Bits and Bytes of Computer Networking](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~VCXYDOBPBJLW/CERTIFICATE_LANDING_PAGE~VCXYDOBPBJLW.jpeg)](https://www.coursera.org/account/accomplishments/records/VCXYDOBPBJLW)
-### [Fundamentals of AI Agents Using RAG and LangChain](https://www.coursera.org/account/accomplishments/records/3HHBC7JW6XNS) [![Fundamentals of AI Agents Using RAG and LangChain](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~3HHBC7JW6XNS/CERTIFICATE_LANDING_PAGE~3HHBC7JW6XNS.jpeg)](https://www.coursera.org/account/accomplishments/records/3HHBC7JW6XNS)
-### [Introduction to Cybersecurity Essentials](https://www.coursera.org/account/accomplishments/records/QK42CQTK7AWW) [![Introduction to Cybersecurity Essentials](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~QK42CQTK7AWW/CERTIFICATE_LANDING_PAGE~QK42CQTK7AWW.jpeg)](https://www.coursera.org/account/accomplishments/records/QK42CQTK7AWW)
-### [Introduction to Cybersecurity Careers](https://www.coursera.org/account/accomplishments/records/S7LGTWAGN3WX) [![Introduction to Cybersecurity Careers](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~S7LGTWAGN3WX/CERTIFICATE_LANDING_PAGE~S7LGTWAGN3WX.jpeg)](https://www.coursera.org/account/accomplishments/records/S7LGTWAGN3WX)
-### [Python for Data Science%2C AI %26 Development](https://www.coursera.org/account/accomplishments/records/ORFJBC9MP3YC) [![Python for Data Science%2C AI %26 Development](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~ORFJBC9MP3YC/CERTIFICATE_LANDING_PAGE~ORFJBC9MP3YC.jpeg)](https://www.coursera.org/account/accomplishments/records/ORFJBC9MP3YC)
-### [Technical Support Fundamentals](https://www.coursera.org/account/accomplishments/records/QNCGNZLIOG7P) [![Technical Support Fundamentals](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~QNCGNZLIOG7P/CERTIFICATE_LANDING_PAGE~QNCGNZLIOG7P.jpeg)](https://www.coursera.org/account/accomplishments/records/QNCGNZLIOG7P)
-### [Introduction to Artificial Intelligence %28AI%29](https://www.coursera.org/account/accomplishments/records/O7KF14SYW3TM) [![Introduction to Artificial Intelligence %28AI%29](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~O7KF14SYW3TM/CERTIFICATE_LANDING_PAGE~O7KF14SYW3TM.jpeg)](https://www.coursera.org/account/accomplishments/records/O7KF14SYW3TM)
-### [Introduction to Game Design](https://www.coursera.org/account/accomplishments/records/1YRI65D1ZKZR) [![Introduction to Game Design](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~1YRI65D1ZKZR/CERTIFICATE_LANDING_PAGE~1YRI65D1ZKZR.jpeg)](https://www.coursera.org/account/accomplishments/records/1YRI65D1ZKZR)
-### [AWS Cloud Technical Essentials](https://www.coursera.org/account/accomplishments/records/X6S2HV1DJVUT) [![AWS Cloud Technical Essentials](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~X6S2HV1DJVUT/CERTIFICATE_LANDING_PAGE~X6S2HV1DJVUT.jpeg)](https://www.coursera.org/account/accomplishments/records/X6S2HV1DJVUT)
-### [Architecting Solutions on AWS](https://www.coursera.org/account/accomplishments/records/SMJKQCROSH7U) [![Architecting Solutions on AWS](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~SMJKQCROSH7U/CERTIFICATE_LANDING_PAGE~SMJKQCROSH7U.jpeg)](https://www.coursera.org/account/accomplishments/records/SMJKQCROSH7U)
-### [Exam Prep: AWS Certified Solutions Architect - Associate](https://www.coursera.org/account/accomplishments/records/84SJHAOI2S5R) [![Exam Prep: AWS Certified Solutions Architect - Associate](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~84SJHAOI2S5R/CERTIFICATE_LANDING_PAGE~84SJHAOI2S5R.jpeg)](https://www.coursera.org/account/accomplishments/records/84SJHAOI2S5R)
-### [Building Data Lakes on AWS](https://www.coursera.org/account/accomplishments/records/9SNF4PJN6RWC) [![Building Data Lakes on AWS](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~9SNF4PJN6RWC/CERTIFICATE_LANDING_PAGE~9SNF4PJN6RWC.jpeg)](https://www.coursera.org/account/accomplishments/records/9SNF4PJN6RWC)
-### [Generative AI: Introduction and Applications](https://www.coursera.org/account/accomplishments/records/6PYEOTM94ZU9) [![Generative AI: Introduction and Applications](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~6PYEOTM94ZU9/CERTIFICATE_LANDING_PAGE~6PYEOTM94ZU9.jpeg)](https://www.coursera.org/account/accomplishments/records/6PYEOTM94ZU9)
-### [Put It to Work: Prepare for Cybersecurity Jobs](https://www.coursera.org/account/accomplishments/records/VEKB8AKZ7EOP) [![Put It to Work: Prepare for Cybersecurity Jobs](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~VEKB8AKZ7EOP/CERTIFICATE_LANDING_PAGE~VEKB8AKZ7EOP.jpeg)](https://www.coursera.org/account/accomplishments/records/VEKB8AKZ7EOP)
-### [Machine Learning with Python](https://www.coursera.org/account/accomplishments/records/0JMQC3VT0RD4) [![Machine Learning with Python](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~0JMQC3VT0RD4/CERTIFICATE_LANDING_PAGE~0JMQC3VT0RD4.jpeg)](https://www.coursera.org/account/accomplishments/records/0JMQC3VT0RD4)
-### [Generative AI: Prompt Engineering Basics](https://www.coursera.org/account/accomplishments/records/MAKRUQZC7P0C) [![Generative AI: Prompt Engineering Basics](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~MAKRUQZC7P0C/CERTIFICATE_LANDING_PAGE~MAKRUQZC7P0C.jpeg)](https://www.coursera.org/account/accomplishments/records/MAKRUQZC7P0C)
-### [Automate Cybersecurity Tasks with Python](https://www.coursera.org/account/accomplishments/records/YM5RRAH012R0) [![Automate Cybersecurity Tasks with Python](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~YM5RRAH012R0/CERTIFICATE_LANDING_PAGE~YM5RRAH012R0.jpeg)](https://www.coursera.org/account/accomplishments/records/YM5RRAH012R0)
-### [Tools of the Trade: Linux and SQL](https://www.coursera.org/account/accomplishments/records/93KGWVVQRUDW) [![Tools of the Trade: Linux and SQL](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~93KGWVVQRUDW/CERTIFICATE_LANDING_PAGE~93KGWVVQRUDW.jpeg)](https://www.coursera.org/account/accomplishments/records/93KGWVVQRUDW)
-### [Project Execution: Running the Project](https://www.coursera.org/account/accomplishments/records/JQYVQJCKD49J) [![Project Execution: Running the Project](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~JQYVQJCKD49J/CERTIFICATE_LANDING_PAGE~JQYVQJCKD49J.jpeg)](https://www.coursera.org/account/accomplishments/records/JQYVQJCKD49J)
-### [Foundations of Cybersecurity](https://www.coursera.org/account/accomplishments/records/KHF5CZO4MN7L) [![Foundations of Cybersecurity](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~KHF5CZO4MN7L/CERTIFICATE_LANDING_PAGE~KHF5CZO4MN7L.jpeg)](https://www.coursera.org/account/accomplishments/records/KHF5CZO4MN7L)
-### [Sound the Alarm: Detection and Response](https://www.coursera.org/account/accomplishments/records/4YPSKCW9Z4PS) [![Sound the Alarm: Detection and Response](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~4YPSKCW9Z4PS/CERTIFICATE_LANDING_PAGE~4YPSKCW9Z4PS.jpeg)](https://www.coursera.org/account/accomplishments/records/4YPSKCW9Z4PS)
-### [Assets%2C Threats%2C and Vulnerabilities](https://www.coursera.org/account/accomplishments/records/YR4CMEIEZIKK) [![Assets%2C Threats%2C and Vulnerabilities](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~YR4CMEIEZIKK/CERTIFICATE_LANDING_PAGE~YR4CMEIEZIKK.jpeg)](https://www.coursera.org/account/accomplishments/records/YR4CMEIEZIKK)
-### [Play It Safe: Manage Security Risks](https://www.coursera.org/account/accomplishments/records/OQKACHZJEHAQ) [![Play It Safe: Manage Security Risks](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~OQKACHZJEHAQ/CERTIFICATE_LANDING_PAGE~OQKACHZJEHAQ.jpeg)](https://www.coursera.org/account/accomplishments/records/OQKACHZJEHAQ)
-### [Connect and Protect: Networks and Network Security](https://www.coursera.org/account/accomplishments/records/HLFWU9LQWKEQ) [![Connect and Protect: Networks and Network Security](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~HLFWU9LQWKEQ/CERTIFICATE_LANDING_PAGE~HLFWU9LQWKEQ.jpeg)](https://www.coursera.org/account/accomplishments/records/HLFWU9LQWKEQ)
-### [Capstone: Applying Project Management in the Real World](https://www.coursera.org/account/accomplishments/records/QFC74LUMKSDL) [![Capstone: Applying Project Management in the Real World](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~QFC74LUMKSDL/CERTIFICATE_LANDING_PAGE~QFC74LUMKSDL.jpeg)](https://www.coursera.org/account/accomplishments/records/QFC74LUMKSDL)
-### [Agile Project Management](https://www.coursera.org/account/accomplishments/records/GG94WNVZ9MLU) [![Agile Project Management](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~GG94WNVZ9MLU/CERTIFICATE_LANDING_PAGE~GG94WNVZ9MLU.jpeg)](https://www.coursera.org/account/accomplishments/records/GG94WNVZ9MLU)
-### [Digital Twins](https://www.coursera.org/account/accomplishments/records/XY3WVKHQZNK8) [![Digital Twins](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~XY3WVKHQZNK8/CERTIFICATE_LANDING_PAGE~XY3WVKHQZNK8.jpeg)](https://www.coursera.org/account/accomplishments/records/XY3WVKHQZNK8)
-### [G Suite Administrator Fundamentals](https://www.coursera.org/account/accomplishments/records/7BGR3HYYALWB) [![G Suite Administrator Fundamentals](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~7BGR3HYYALWB/CERTIFICATE_LANDING_PAGE~7BGR3HYYALWB.jpeg)](https://www.coursera.org/account/accomplishments/records/7BGR3HYYALWB)
-### [Foundations of Project Management](https://www.coursera.org/account/accomplishments/records/JEW3AJ2EVATY) [![Foundations of Project Management](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~JEW3AJ2EVATY/CERTIFICATE_LANDING_PAGE~JEW3AJ2EVATY.jpeg)](https://www.coursera.org/account/accomplishments/records/JEW3AJ2EVATY)
-### [Project Planning: Putting It All Together](https://www.coursera.org/account/accomplishments/records/F44CJCASFM3K) [![Project Planning: Putting It All Together](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~F44CJCASFM3K/CERTIFICATE_LANDING_PAGE~F44CJCASFM3K.jpeg)](https://www.coursera.org/account/accomplishments/records/F44CJCASFM3K)
-### [Project Initiation: Starting a Successful Project](https://www.coursera.org/account/accomplishments/records/WTKQRTS4AEXR) [![Project Initiation: Starting a Successful Project](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~WTKQRTS4AEXR/CERTIFICATE_LANDING_PAGE~WTKQRTS4AEXR.jpeg)](https://www.coursera.org/account/accomplishments/records/WTKQRTS4AEXR)
-
-
+</details>
